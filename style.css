@@ -1,0 +1,553 @@
+.pro{
+  display: flex;
+  gap:3%;
+  margin-left:50px;
+  
+}
+.fig{ 
+    display:flex;
+    gap:30%;
+    margin-left:55%;
+}
+.hero{
+    display:flex;
+    align-items: center;
+    width:90%;
+    padding:15px 40px;
+    justify-content: space-between;
+    margin-left:40px;
+    position:sticky;
+    top: 0px;
+    background-color: white;
+}
+.her{
+    margin-left:30px;
+    display: flex;
+    justify-content:space-evenly;
+    width: 80%;
+    font-size:150%;
+    position: sticky;
+}
+.ak{
+    color: white;
+    background-color: black;
+    padding:7px;
+    border-radius:10px;
+}
+.mom{
+    height:700px;
+    background-image:url(../../ASSETS/home.jpeg);
+    background-repeat:no-repeat;
+    background-size: cover;
+    justify-content: center;
+    align-items:center;
+    display: flex;
+    width:100%;
+}
+.v{
+    padding:10px;
+}
+.p{
+    color:white ;
+}
+.container{
+    display:flex;
+    align-items: center;
+    width:90%;
+    padding:15px 40px;
+    justify-content: space-between;
+    margin-left:40px;
+}
+.featured{
+    margin-left:30px;
+    display: flex;
+    justify-content:space-evenly;
+    width: 70%;
+    font-size:15px;
+}
+.tagline{
+    font-weight: bold;
+    font-size:1.2rem;
+    color: orangered;
+}
+.content{
+    width:45%;
+    padding: 20px;
+}
+.mam{
+    padding:15px ;
+}
+.ka{
+   width:300px;
+   border-radius:10px;
+}
+.love{
+    color: orangered;
+}
+.coneer{
+    width: 30%;
+}
+.info-item{
+    display:flex;
+    align-items: center;
+    margin-left: 10px;
+    gap:8%;
+   
+}
+.info{
+    display:flex;
+    align-items: center;
+    margin: 15px;  
+}
+.item{
+    display:flex;
+    align-items: center;
+    margin: 15px;
+}
+.kadal{
+    display:flex;
+    align-items: center;
+    margin:15px;
+}
+.cone{
+    width:300px;
+    border-radius: 10px;
+    height:470px;
+
+}
+.adhi{
+height:700px;
+background-image:url("../../ASSETS/I.jpeg");
+background-repeat:no-repeat;
+background-size: cover;
+justify-content: center;
+align-items:center;
+display: flex;
+width:100%;
+}
+.venky{
+  color:red;
+  font-size:20px;
+  margin-left:90px; 
+}
+.pinni{
+    color:white;
+    font-size:50px;
+}
+.anna{
+    height:500px;
+    width:200%;
+    background-image:url(../../ASSETS/sofa.jpeg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    justify-content: center;
+    align-items: center;
+    display:flex;
+}
+.danvi{
+    display:flex;
+    align-items:center;
+    width:90%;
+    padding:55px;
+    margin-left:40px; 
+    justify-content: center;
+    justify-content:space-around;
+}
+.bavin{
+background-color:bisque;
+border-radius: 10px;
+display: flex;
+align-items: center;
+padding: 20px;
+width: 15%;
+gap: 5%;
+}
+.ba{
+    color:orangered
+}
+.mama{
+    background-color: bisque;
+    border-radius: 10px;
+}
+.ra{
+    color: orangered;
+}
+.hen{
+    background-color: bisque;
+    border-radius: 1opx;
+}
+.pa{
+    color: orangered;
+}
+.ni{
+    color: orangered;
+    margin-left: 10px;
+    padding:10px;
+}
+.nish{
+    display: flex;
+    padding:10px;
+}
+.anth{
+    margin-left:500px;
+    padding: 30px;
+}
+.akk{
+    padding:10px;
+    border-radius: 10px;
+    background-color:orangered;
+    color: white;
+}
+.vv{
+    padding:10px;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+}
+.vb{
+    padding:10px;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+}
+.red{
+    display: flex;
+    align-items: center;
+    gap:5%;
+    margin-left: 35px;
+
+}
+.gar{
+    background-color:whitesmoke;
+    width: 25%;
+    border-radius: 10px;
+}
+.con{
+    display: flex;
+    padding:20px;
+}
+.papy{
+    margin-left:40px;
+}
+.mar{
+    margin-left: 60px;
+}
+.can{
+    padding:10px;
+    background-color:black;
+    color:white;
+    border-radius: 10px;
+}
+.pad{
+    padding:10px;
+}
+.prop{
+    color:orangered;
+    margin-left:45%; 
+    padding:20px; 
+}
+.big{
+    margin-left:38%;
+}
+.gry{
+    background-color:white;
+}
+.card{
+    display: flex;
+    gap:8px;
+}
+.margin{
+    margin-left:40px;
+}
+.bill{
+    display: flex;
+    gap:8%;
+    margin-left:45px;
+} 
+.buter{
+    height: 40px;
+    background-color:lightsalmon;
+    border-radius:10px;
+    padding: 10px;
+}
+.font{
+    font-size:25px;
+    color: orangered;
+} 
+.heroi{
+    font-size: 20px;
+} 
+.adjur{
+    display: flex;
+    gap:12%;
+    margin-left:30px;
+}
+.boxer{
+    display: flex;
+    gap:7%;
+    margin-left:30px;
+}
+.button{
+    display: flex;
+    gap:25%;
+    margin-left:30px;
+    padding:25px;
+}
+.bun{
+    background-color: black;
+    color:white;
+    padding:10px;
+    border-radius:10px;
+}
+.secury{
+    margin-left:40px;
+    background-color:whitesmoke;
+}
+.backg{
+    background-image:url(../../ASSETS/background.jpeg);
+    height: 350px;
+    justify-content: center;
+align-items:center;
+display: flex;
+padding: 80px;
+background-size: cover;
+}
+.image{
+    background-image: url(../../ASSETS/background\ image\ 2.jpeg);
+    height:250px;
+    justify-content: center;
+    align-items:center;
+    display: flex
+}
+.butter{
+    padding:10px;
+}
+.heading{
+    color:white;
+    font-size:40px;
+}
+.class{
+  margin-left:32%;
+  padding: 60px;
+  gap:5%;
+  display: flex;
+}
+.blue{
+    padding:7px;
+    background-color:black;
+    color:white;
+    border-radius:5px;
+}
+.bluen{
+    padding:7px;
+    background-color:orangered; 
+    border-radius:5px;
+}
+.housemade{
+    display: flex;
+   gap:4%;
+   padding:50px;
+}
+.appart{
+    margin-left:40px;
+    border-radius: 10px;
+    color: black;
+    background-color:palegoldenrod;
+    padding: 10px;
+}
+.header{
+    margin-left:40px;
+}
+.info-itemn{
+    display: flex;
+    height: 10%;
+    padding:35px;
+    align-items: center;
+    gap:5%;
+}
+.para{
+   margin-left:20px; 
+   padding: 25px;
+}
+.side{
+    color:orangered;
+    font-size: 20px;
+    margin-left:40px;
+}
+.how{
+    font-size:20px;
+    margin-left: 40px;
+}
+.copyright{
+    background-color:black;
+    height:70px;
+    padding: 10px;
+    color:white;
+    align-items:center;
+}
+.padd{
+    padding:30px;
+    margin-left:320px;
+}
+.coneer{
+ padding: 10px;
+ height: 450px;
+ margin-left: 20px;
+ width: 30px;
+ align-items: center;
+ border-radius: 10px;
+}
+.hoi{
+    color: orangered;
+    padding:30px;
+    width:15%;
+}
+.cardu{
+    display: flex;
+    align-items: center;
+    gap:2%;
+    background-color:wheat;
+    width:45%;
+    border-radius: 10px;
+    height:25%;
+   
+}
+.cardun{
+    display: flex;
+    align-items: center;
+    gap:2%;
+    background-color:wheat;
+    width:45%;
+    border-radius: 10px;
+    height:25%;
+}
+.sec{
+    margin-left: 30px;
+}
+.vid{
+    margin-left: 30px;
+}
+.sec{
+    display: flex;
+}
+.fily{
+    width:40%;
+    margin-left:80px;
+    border-radius:10px;
+}
+.nama{
+    padding:20px;
+    gap:5%;
+}
+.fair{
+    border-radius: 10px;
+    padding:10px;
+    background-color:lightgrey;
+}
+.fairm{
+    border-radius: 10px;
+    padding:10px;
+}
+.classm{
+    padding:10px;
+    border-radius: 10px;
+    background-color:black;
+    color: white;
+}
+.footer{
+    padding:30px
+}
+.one{
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+}
+.dispei{
+    display: flex;
+    gap:2%;
+    margin-left:45%;
+}
+.two{
+    border-radius: 10px;
+    background-color:orangered;
+    color: white;  
+}
+.fom{
+    display: flex;
+    margin-top: 60%;
+}
+.corn{
+    display: flex;
+    align-items: center;
+    gap:5%;
+    background-color: wheat;
+    width:17%;
+    border-radius: 10px;
+}
+.konn{
+    display: flex;
+    gap:1%;
+}
+.sagar{
+    display: flex;
+}
+.icon{
+    height: 30px;
+}
+.nishaki{
+display: flex;
+gap: 20px;
+justify-content: center;
+margin-top:550px;
+}
+.mapp iframe{
+width:900px;
+height:550;
+border-radius:10px;
+}
+.sri{
+    background: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.sri input,
+.sri textarea{
+    padding: 10px;
+    border-radius: 10px;
+}
+.can{
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border-radius: 10px;
+    }
+    .shamp{
+        display: flex;
+        padding: 30px;
+        gap:5%;
+    }
+  .copyrigh{
+    background-color: black;
+    color: white;
+    height:10px;
+    align-items: center;
+    padding:50px;
+  }
+  .paddn{
+  margin-left:90px;
+  }
+  .foote{
+   padding:15%;
+  }
+  .kolo{
+    align-items: center;
+    margin-bottom: 30px;
+  }
+  .mango iframe{
+    padding: 10px;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+  }
